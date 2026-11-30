@@ -1,25 +1,25 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="C Programming Lab Record — a complete collection of 28 C programming experiments, digitized into clean, copy-ready code" width="100%"/>
+  <img src=".github/assets/banner.svg" alt="C Programming Lab Record — a complete collection of 43 C programming experiments, digitized into clean, copy-ready code" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="Lab Build" src="https://github.com/akhil-tg/01012008/actions/workflows/run.yml/badge.svg"/></a>
-  <a href="https://github.com/akhil-tg/01012008"><img alt="experiments" src="https://img.shields.io/badge/Experiments-28-818cf8?style=for-the-badge&logo=c&logoColor=white"/></a>
+  <a href="https://github.com/akhil-tg/01012008"><img alt="experiments" src="https://img.shields.io/badge/Experiments-43-818cf8?style=for-the-badge&logo=c&logoColor=white"/></a>
   <a href="https://github.com/akhil-tg/01012008"><img alt="language" src="https://img.shields.io/badge/Language-C-1e1b4b?style=for-the-badge&logo=c&logoColor=white"/></a>
-  <a href="https://github.com/akhil-tg/01012008/blob/main/C_Lab_Record.pdf"><img alt="pdf" src="https://img.shields.io/badge/Full_PDF-35_pages-ea580c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
+  <a href="https://github.com/akhil-tg/01012008/blob/main/C_Lab_Record.pdf"><img alt="pdf" src="https://img.shields.io/badge/Full_PDF-download-ea580c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
 </p>
 
 # C Programming Lab Record
 
-**28 C programming experiments, digitized from a handwritten lab record into clean, copy-ready code.**
+**43 C programming experiments, digitized from lab records into clean, copy-ready code.**
 
 > 🎯 **The mission:** Learn C by reading, running, and modifying small, self-contained lab programs — no setup headaches, just `gcc` and go.
 
 <p align="center">✨ Every program below has a <b>1-click copy button</b> on GitHub — hover over a code block and press 📋</p>
 
 <p align="center">
-  <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="28/28 compile clean" src="https://img.shields.io/badge/28%2F28-compile%20clean-22C55E?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
-  <img alt="37 core concepts" src="https://img.shields.io/badge/37-core%20concepts-4F46E5?style=for-the-badge&logo=c&logoColor=white"/>
+  <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="43/43 compile clean" src="https://img.shields.io/badge/43%2F43-compile%20clean-22C55E?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
+  <img alt="53 core concepts" src="https://img.shields.io/badge/53-core%20concepts-4F46E5?style=for-the-badge&logo=c&logoColor=white"/>
   <img alt="zero setup" src="https://img.shields.io/badge/0-setup%20headaches-EA580C?style=for-the-badge&logo=fire&logoColor=white"/>
 </p>
 
@@ -27,7 +27,7 @@
 
 ## 🎓 What you'll learn
 
-<p align="center"><sub>🍿 28 tiny programs, one giant leap for your C skills — here's the treasure map:</sub></p>
+<p align="center"><sub>🍿 43 tiny programs, one giant leap for your C skills — here's the treasure map:</sub></p>
 
 | 🧠 Skill you'll unlock | 🧪 Where you learn it |
 |------------------------|----------------------|
@@ -37,7 +37,11 @@
 | **Decision making** — `if-else`, ternary, else-if ladders | Experiments 8, 11–19 |
 | **Menu magic** — `switch-case`, `break`, menu-driven programs | Experiments 20, 21 |
 | **Loop arts & crafts** — nested loops, stars, triangles, Floyd | Experiments 19, 22–24 |
-| **Data wrangling** — 1D arrays, 2D matrices, matrix addition | Experiments 25–28 |
+| **Data wrangling** — 1D arrays, 2D matrices, matrix addition | Experiments 25–28, 39–43 |
+| **Number crunching** — factorial, reverse, prime, Armstrong, Fibonacci | Experiments 29–33, 35 |
+| **Sorting** — ascending and descending order | Experiment 34 |
+| **Text handling** — reading and printing strings | Experiment 38 |
+| **More patterns** — pyramid and Floyd triangle | Experiments 36, 37 |
 
 ---
 
@@ -65,13 +69,13 @@ gcc <filename>.c -o program && ./program
 > | `getch();` | `getchar();` |
 > | `void main()` | `int main()` … `return 0;` |
 >
-> ✔️ Fun fact: the CI badge up top compiles **all 28 experiments with real GCC** on every push — Turbo-C-isms and all (`gcc -w` is forgiving like a favourite teacher).
+> ✔️ Fun fact: the CI badge up top compiles **all 43 experiments with real GCC** on every push — Turbo-C-isms and all (`gcc -w` is forgiving like a favourite teacher).
 
 ---
 
 <h2 align="center">📑 Index</h2>
 
-<p align="center"><sub>🗺️ 28 adventures, 6 flavours — pick a topic and jump straight in. Every program has a <b>1-click copy button</b> on GitHub (hover a code block → press 📋)!</sub></p>
+<p align="center"><sub>🗺️ 43 adventures, 9 flavours — pick a topic and jump straight in. Every program has a <b>1-click copy button</b> on GitHub (hover a code block → press 📋)!</sub></p>
 
 #### 🔵 Basics & Formulas
 
@@ -121,6 +125,8 @@ gcc <filename>.c -o program && ./program
 | 22 | [Display star pattern](#experiment-22-display-star-pattern) | `nested for loops` · `patterns` |
 | 23 | [Display number triangle pattern](#experiment-23-display-number-triangle-pattern) | `nested for loops` · `patterns` |
 | 24 | [Print Floyd triangle](#experiment-24-print-floyd-triangle) | `nested for loops` · `counter variable` |
+| 36 | [Pyramid star pattern](#experiment-36-pyramid-star-pattern) | `pyramid pattern` · `nested loops` |
+| 37 | [Floyd triangle](#experiment-37-floyd-triangle) | `Floyd triangle` · `counter variable` |
 
 #### 🔴 Arrays & Matrices
 
@@ -130,6 +136,34 @@ gcc <filename>.c -o program && ./program
 | 26 | [Find the largest element in an array](#experiment-26-find-the-largest-element-in-an-array) | `1D arrays` · `comparison` |
 | 27 | [Display a matrix](#experiment-27-display-a-matrix) | `2D arrays` · `nested loops` |
 | 28 | [Addition of two matrices](#experiment-28-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
+| 39 | [Array elements using limit](#experiment-39-array-elements-using-limit) | `array input` · `for loop` |
+| 40 | [Sum of array elements](#experiment-40-sum-of-array-elements) | `1D arrays` · `for loop` |
+| 41 | [Largest element from an array](#experiment-41-largest-element-from-an-array) | `1D arrays` · `comparison` |
+| 42 | [Display a matrix](#experiment-42-display-a-matrix) | `2D arrays` · `nested loops` |
+| 43 | [Addition of two matrices](#experiment-43-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
+
+#### 🔢 Number Logic
+
+| # | Experiment | Concepts |
+|:-:|------------|----------|
+| 29 | [Factorial of a number](#experiment-29-factorial-of-a-number) | `factorial` · `for loop` |
+| 30 | [Reverse of a number](#experiment-30-reverse-of-a-number) | `reverse number` · `while loop` |
+| 31 | [Prime or not](#experiment-31-prime-or-not) | `prime check` · `modulo` |
+| 32 | [Armstrong or not](#experiment-32-armstrong-or-not) | `Armstrong number` · `digit extraction` |
+| 33 | [Fibonacci series](#experiment-33-fibonacci-series) | `Fibonacci series` · `variable update` |
+| 35 | [Sum of first 10 natural numbers](#experiment-35-sum-of-first-10-natural-numbers) | `natural numbers` · `for loop` |
+
+#### 📊 Sorting
+
+| # | Experiment | Concepts |
+|:-:|------------|----------|
+| 34 | [Ascending and descending order](#experiment-34-ascending-and-descending-order) | `sorting` · `nested loops` |
+
+#### 📝 Strings
+
+| # | Experiment | Concepts |
+|:-:|------------|----------|
+| 38 | [String using gets and puts](#experiment-38-string-using-gets-and-puts) | `strings` · `gets/puts` |
 
 ## 🧪 Experiments
 
@@ -1719,7 +1753,782 @@ Sum of the two matrices:
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;🎉 <b>That's all 28 — you finished the record!</b></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-29-factorial-of-a-number">next: experiment 29 ➜</a></sub></p>
+
+---
+
+### Experiment 29: Factorial of a number
+
+> 🎯 **AIM:** To find the factorial of a number.
+>
+> 😄 *Five factorial is 120 — the loop that keeps multiplying. ✖️*
+
+<p align="left"><sub>🧠 `factorial` · `for loop`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int n, i;
+    long int fact = 1;
+    clrscr();
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    for(i = 1; i <= n; i++)
+    {
+        fact = fact * i;
+    }
+    printf("Factorial = %ld", fact);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 29-factorial-of-a-number.c -o prog && ./prog
+Enter a number: 5
+Factorial = 120
+```
+
+<sub>📝 Manual Expt. 22.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-30-reverse-of-a-number">next: experiment 30 ➜</a></sub></p>
+
+---
+
+### Experiment 30: Reverse of a number
+
+> 🎯 **AIM:** To find the reverse of a number.
+>
+> 😄 *1234 walks in backwards as 4321. 🔄*
+
+<p align="left"><sub>🧠 `reverse number` · `while loop`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int n, rem, rev = 0;
+    clrscr();
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    while(n != 0)
+    {
+        rem = n % 10;
+        rev = rev * 10 + rem;
+        n = n / 10;
+    }
+    printf("Reverse of the number = %d", rev);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 30-reverse-of-a-number.c -o prog && ./prog
+Enter a number: 1234
+Reverse of the number = 4321
+```
+
+<sub>📝 Manual Expt. 23.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-31-prime-or-not">next: experiment 31 ➜</a></sub></p>
+
+---
+
+### Experiment 31: Prime or not
+
+> 🎯 **AIM:** To check whether a number is prime or not.
+>
+> 😄 *Only 1 and itself may divide it — prime detective on duty. 🕵️*
+
+<p align="left"><sub>🧠 `prime check` · `modulo`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int n, i, flag = 0;
+    clrscr();
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    if(n <= 1)
+    {
+        flag = 1;
+    }
+    for(i = 2; i <= n / 2; i++)
+    {
+        if(n % i == 0)
+        {
+            flag = 1;
+            break;
+        }
+    }
+    if(flag == 0)
+        printf("%d is a Prime number", n);
+    else
+        printf("%d is not a Prime number", n);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 31-prime-or-not.c -o prog && ./prog
+Enter a number: 17
+17 is a Prime number
+```
+
+<sub>📝 Manual Expt. 24.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-32-armstrong-or-not">next: experiment 32 ➜</a></sub></p>
+
+---
+
+### Experiment 32: Armstrong or not
+
+> 🎯 **AIM:** To check whether a number is Armstrong or not.
+>
+> 😄 *153 = 1³ + 5³ + 3³ — digits doing gymnastics. 💪*
+
+<p align="left"><sub>🧠 `Armstrong number` · `digit extraction`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int n, temp, rem, sum = 0;
+    clrscr();
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    temp = n;
+    while(temp != 0)
+    {
+        rem = temp % 10;
+        sum = sum + (rem * rem * rem);
+        temp = temp / 10;
+    }
+    if(sum == n)
+        printf("%d is an Armstrong number", n);
+    else
+        printf("%d is not an Armstrong number", n);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 32-armstrong-or-not.c -o prog && ./prog
+Enter a number: 153
+153 is an Armstrong number
+```
+
+<sub>📝 Manual Expt. 25.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-33-fibonacci-series">next: experiment 33 ➜</a></sub></p>
+
+---
+
+### Experiment 33: Fibonacci series
+
+> 🎯 **AIM:** To display the Fibonacci series.
+>
+> 😄 *0, 1, then add the last two forever. 🐇*
+
+<p align="left"><sub>🧠 `Fibonacci series` · `variable update`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int n, i, t1 = 0, t2 = 1, nextTerm;
+    clrscr();
+    printf("Enter the number of terms: ");
+    scanf("%d", &n);
+    printf("Fibonacci Series: ");
+    for(i = 1; i <= n; i++)
+    {
+        printf("%d ", t1);
+        nextTerm = t1 + t2;
+        t1 = t2;
+        t2 = nextTerm;
+    }
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 33-fibonacci-series.c -o prog && ./prog
+Enter the number of terms: 8
+Fibonacci Series: 0 1 1 2 3 5 8 13 
+```
+
+<sub>📝 Manual Expt. 26.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-34-ascending-and-descending-order">next: experiment 34 ➜</a></sub></p>
+
+---
+
+### Experiment 34: Ascending and descending order
+
+> 🎯 **AIM:** To display numbers in ascending and descending order.
+>
+> 😄 *Same numbers, two directions — up then down. ↕️*
+
+<p align="left"><sub>🧠 `sorting` · `nested loops`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int a[50], n, i, j, temp;
+    clrscr();
+    printf("Enter total numbers: ");
+    scanf("%d", &n);
+    printf("Enter %d numbers:\n", n);
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+    for(i = 0; i < n - 1; i++)
+    {
+        for(j = i + 1; j < n; j++)
+        {
+            if(a[i] > a[j])
+            {
+                temp = a[i];
+                a[i] = a[j];
+                a[j] = temp;
+            }
+        }
+    }
+    printf("\nAscending order: ");
+    for(i = 0; i < n; i++)
+        printf("%d ", a[i]);
+    printf("\nDescending order: ");
+    for(i = n - 1; i >= 0; i--)
+        printf("%d ", a[i]);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 34-ascending-and-descending-order.c -o prog && ./prog
+Enter total numbers: 5
+Enter 5 numbers:
+5 3 8 1 9
+
+Ascending order: 1 3 5 8 9 
+Descending order: 9 8 5 3 1 
+```
+
+<sub>📝 Manual Expt. 27.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-35-sum-of-first-10-natural-numbers">next: experiment 35 ➜</a></sub></p>
+
+---
+
+### Experiment 35: Sum of first 10 natural numbers
+
+> 🎯 **AIM:** To calculate the sum of the first 10 natural numbers.
+>
+> 😄 *1 + 2 + … + 10 = 55, no calculator needed. ➕*
+
+<p align="left"><sub>🧠 `natural numbers` · `for loop`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int i, sum = 0;
+    clrscr();
+    for(i = 1; i <= 10; i++)
+    {
+        sum = sum + i;
+    }
+    printf("Sum of first 10 natural numbers = %d", sum);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 35-sum-of-first-10-natural-numbers.c -o prog && ./prog
+Sum of first 10 natural numbers = 55
+```
+
+<sub>📝 Manual Expt. 28. Needs no input.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-36-pyramid-star-pattern">next: experiment 36 ➜</a></sub></p>
+
+---
+
+### Experiment 36: Pyramid star pattern
+
+> 🎯 **AIM:** To display the * pattern in pyramid shape.
+>
+> 😄 *Stars stack into a pyramid, one row at a time. 🔺*
+
+<p align="left"><sub>🧠 `pyramid pattern` · `nested loops`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int rows, i, j, space;
+    clrscr();
+    printf("Enter number of rows: ");
+    scanf("%d", &rows);
+    for(i = 1; i <= rows; i++)
+    {
+        for(space = 1; space <= rows - i; space++)
+        {
+            printf(" ");
+        }
+        for(j = 1; j <= (2 * i - 1); j++)
+        {
+            printf("*");
+        }
+        printf("\n");
+    }
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 36-pyramid-star-pattern.c -o prog && ./prog
+Enter number of rows: 5
+    *
+   ***
+  *****
+ *******
+*********
+```
+
+<sub>📝 Manual Expt. 29.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-37-floyd-triangle">next: experiment 37 ➜</a></sub></p>
+
+---
+
+### Experiment 37: Floyd triangle
+
+> 🎯 **AIM:** To display the Floyd triangle.
+>
+> 😄 *Row by row, the counter never stops. 🔁*
+
+<p align="left"><sub>🧠 `Floyd triangle` · `counter variable`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int rows, i, j, num = 1;
+    clrscr();
+    printf("Enter number of rows: ");
+    scanf("%d", &rows);
+    for(i = 1; i <= rows; i++)
+    {
+        for(j = 1; j <= i; j++)
+        {
+            printf("%d ", num);
+            num++;
+        }
+        printf("\n");
+    }
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 37-floyd-triangle.c -o prog && ./prog
+Enter number of rows: 5
+1 
+2 3 
+4 5 6 
+7 8 9 10 
+11 12 13 14 15 
+```
+
+<sub>📝 Manual Expt. 30 — same idea as Experiment 24.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-38-string-using-gets-and-puts">next: experiment 38 ➜</a></sub></p>
+
+---
+
+### Experiment 38: String using gets and puts
+
+> 🎯 **AIM:** To accept a string using gets() and print the same using puts().
+>
+> 😄 *Type a line, get the same line back — strings say hello. 📝*
+
+<p align="left"><sub>🧠 `strings` · `gets/puts`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    char str[100];
+    clrscr();
+    printf("Enter a string: ");
+    gets(str);
+    printf("Entered string is: ");
+    puts(str);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 38-string-using-gets-and-puts.c -o prog && ./prog
+Enter a string: Hello World
+Entered string is: Hello World
+```
+
+<sub>📝 Manual Expt. 31. The runnable source uses `fgets()`; `gets()` was removed from modern C.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-39-array-elements-using-limit">next: experiment 39 ➜</a></sub></p>
+
+---
+
+### Experiment 39: Array elements using limit
+
+> 🎯 **AIM:** To input and print array elements using a limit.
+>
+> 😄 *Read a list, print the list — arrays at their simplest. 📋*
+
+<p align="left"><sub>🧠 `array input` · `for loop`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int arr[50], limit, i;
+    clrscr();
+    printf("Enter array limit: ");
+    scanf("%d", &limit);
+    printf("Enter %d elements:\n", limit);
+    for(i = 0; i < limit; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+    printf("Array elements are:\n");
+    for(i = 0; i < limit; i++)
+    {
+        printf("%d ", arr[i]);
+    }
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 39-array-elements-using-limit.c -o prog && ./prog
+Enter array limit: 5
+Enter 5 elements:
+1 2 3 4 5
+Array elements are:
+1 2 3 4 5 
+```
+
+<sub>📝 Manual Expt. 32 — reads and prints an array; Experiment 25 also adds the sum.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-40-sum-of-array-elements">next: experiment 40 ➜</a></sub></p>
+
+---
+
+### Experiment 40: Sum of array elements
+
+> 🎯 **AIM:** To find the sum of array elements.
+>
+> 😄 *Every element joins the total. 🧮*
+
+<p align="left"><sub>🧠 `1D arrays` · `for loop`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int arr[50], n, i, sum = 0;
+    clrscr();
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter %d elements:\n", n);
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+        sum = sum + arr[i];
+    }
+    printf("Sum of array elements = %d", sum);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 40-sum-of-array-elements.c -o prog && ./prog
+Enter number of elements: 5
+Enter 5 elements:
+1 2 3 4 5
+Sum of array elements = 15
+```
+
+<sub>📝 Manual Expt. 33 — same idea as Experiment 25.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-41-largest-element-from-an-array">next: experiment 41 ➜</a></sub></p>
+
+---
+
+### Experiment 41: Largest element from an array
+
+> 🎯 **AIM:** To print the largest element from an array.
+>
+> 😄 *The biggest element takes the crown. 👑*
+
+<p align="left"><sub>🧠 `1D arrays` · `comparison`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int arr[50], n, i, largest;
+    clrscr();
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter %d elements:\n", n);
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+    largest = arr[0];
+    for(i = 1; i < n; i++)
+    {
+        if(arr[i] > largest)
+        {
+            largest = arr[i];
+        }
+    }
+    printf("Largest element = %d", largest);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 41-largest-element-from-an-array.c -o prog && ./prog
+Enter number of elements: 5
+Enter 5 elements:
+3 9 4 7 1
+Largest element = 9
+```
+
+<sub>📝 Manual Expt. 34 — same idea as Experiment 26.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-42-display-a-matrix">next: experiment 42 ➜</a></sub></p>
+
+---
+
+### Experiment 42: Display a matrix
+
+> 🎯 **AIM:** To display a matrix.
+>
+> 😄 *Rows and columns, printed as a grid. 🧱*
+
+<p align="left"><sub>🧠 `2D arrays` · `nested loops`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int mat[10][10], r, c, i, j;
+    clrscr();
+    printf("Enter number of rows and columns: ");
+    scanf("%d %d", &r, &c);
+    printf("Enter matrix elements:\n");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            scanf("%d", &mat[i][j]);
+        }
+    }
+    printf("The Matrix is:\n");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            printf("%d\t", mat[i][j]);
+        }
+        printf("\n");
+    }
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 42-display-a-matrix.c -o prog && ./prog
+Enter number of rows and columns: 2 3
+Enter matrix elements:
+1 2 3 4 5 6
+The Matrix is:
+1	2	3
+4	5	6
+```
+
+<sub>📝 Manual Expt. 35 — same idea as Experiment 27.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-43-addition-of-two-matrices">next: experiment 43 ➜</a></sub></p>
+
+---
+
+### Experiment 43: Addition of two matrices
+
+> 🎯 **AIM:** To add two matrices.
+>
+> 😄 *Two grids, cell by cell, one sum. ➕➕*
+
+<p align="left"><sub>🧠 `2D arrays` · `matrix addition`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int a[10][10], b[10][10], sum[10][10], r, c, i, j;
+    clrscr();
+    printf("Enter number of rows and columns: ");
+    scanf("%d %d", &r, &c);
+    printf("Enter elements of first matrix:\n");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+    printf("Enter elements of second matrix:\n");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            sum[i][j] = a[i][j] + b[i][j];
+        }
+    }
+    printf("Sum of the two matrices:\n");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            printf("%d\t", sum[i][j]);
+        }
+        printf("\n");
+    }
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 43-addition-of-two-matrices.c -o prog && ./prog
+Enter number of rows and columns: 2 2
+Enter elements of first matrix:
+1 2 3 4
+Enter elements of second matrix:
+5 6 7 8
+Sum of the two matrices:
+6	8
+10	12
+```
+
+<sub>📝 Manual Expt. 36 — same idea as Experiment 28.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;🎉 <b>That's all 43 — you finished the record!</b></sub></p>
 
 ---
 
@@ -1728,9 +2537,9 @@ Sum of the two matrices:
 | | |
 |---|---|
 | 🎓 **Subject** | C Programming Lab |
-| 🧪 **Experiments** | 28 |
-| 🖊️ **Source** | Handwritten lab record, digitized |
-| 📄 **Full printable PDF** | [C_Lab_Record.pdf](./C_Lab_Record.pdf) — 35 pages, ready to print |
+| 🧪 **Experiments** | 43 |
+| 🖊️ **Source** | Handwritten lab record + Turbo C++ manual, digitized |
+| 📄 **Full printable PDF** | [C_Lab_Record.pdf](./C_Lab_Record.pdf) — ready to print |
 | 🌐 **Repository** | [akhil-tg/01012008](https://github.com/akhil-tg/01012008) |
 
 <p align="center">

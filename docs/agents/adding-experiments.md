@@ -1,6 +1,6 @@
 # Adding experiments
 
-The end-to-end workflow when a lab experiment is added or changed: source program, sample input, README lab card, index, every count that claims "28", the PDF, and the ship step. Work the steps in order; each ends on a checkable completion criterion.
+The end-to-end workflow when a lab experiment is added or changed: source program, sample input, README lab card, index, every count that claims the current total (43), the PDF, and the ship step. Work the steps in order; each ends on a checkable completion criterion.
 
 ## Steps
 
@@ -34,12 +34,13 @@ Add a row to the matching concept-group table (see **Concept groups**): experime
 
 The number of experiments is claimed in several places; find them all and make them agree:
 
-- Top badges row: `Experiments-28` shield
-- Banner: the `28 Experiments` chip text **and** the SVG's `aria-label`
-- Hero stats: the `28/28 compile clean` and `37 core concepts` badges (concept count only when new chips introduce a concept)
+- Top badges row: `Experiments-43` shield
+- Banner: the `43 Experiments` chip text, the SVG's `aria-label`, **and** the `43 lab experiments` tagline
+- CI step name: `Compile and run all 43 experiments` in `.github/workflows/run.yml`
+- Hero stats: the `43/43 compile clean` and `53 core concepts` badges (concept count only when new chips introduce a concept)
 - "What you'll learn" table: new skill row or experiment references
 - Title, mission line, and About table
-- The last experiment's finisher line ("That's all 28 🎉") moves to the new last experiment
+- The last experiment's finisher line ("That's all 43 🎉") moves to the new last experiment
 
 **Done when:** a search for the old count finds no stale claim.
 
@@ -96,9 +97,11 @@ The README's ```c blocks for the original 28 intentionally keep the handwritten 
 
 New experiments have no handwritten record: their README ```c block mirrors the source file exactly. The source is the single source of truth.
 
+Programs sourced from a printed manual (for example the Turbo C++ Lab Manual, Expt. 22–36) are **record experiments**: the README keeps the manual's Turbo-C code, and `experiments/*.c` is the modern GCC-runnable equivalent. Note the manual's own experiment number in the card's footer so the two numbering schemes stay traceable.
+
 ### Concept groups
 
-Six groups, in page order: 🔵 Basics & Formulas · 🟣 Operators & Swaps · 🟠 Conditionals · 🟡 Switch & Menus · 🟢 Loops & Patterns · 🔴 Arrays & Matrices. Headers rotate these accents; a new group takes the next color in that rotation.
+Nine groups, in page order: 🔵 Basics & Formulas · 🟣 Operators & Swaps · 🟠 Conditionals · 🟡 Switch & Menus · 🟢 Loops & Patterns · 🔴 Arrays & Matrices · 🔢 Number Logic · 📊 Sorting · 📝 Strings. New experiments append their group after the last group, and a new group takes the next accent in that rotation.
 
 ### Anchors
 

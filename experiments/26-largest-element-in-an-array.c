@@ -4,10 +4,10 @@ int main()
     int n, i, largest;
     int arr[100];
 
-    printf(" Enter the number of elements : ");
+    printf("Enter the number of elements: ");
     scanf("%d", &n);
 
-    printf(" Enter %d elements : \n", n);
+    printf("Enter %d elements:\n", n);
     for (i = 0; i < n; i++)
     {
         scanf("%d", &arr[i]);
@@ -22,7 +22,7 @@ int main()
         }
     }
 
-    printf(" Largest element = %d", largest);
+    printf("Largest element = %d", largest);
 
     return 0;
 }

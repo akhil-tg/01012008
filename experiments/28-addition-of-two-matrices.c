@@ -4,10 +4,10 @@ int main()
     int r, c, i, j;
     int mat1[10][10], mat2[10][10], sum[10][10];
 
-    printf(" Enter number of rows and columns : ");
-    scanf("%d %d", &r, &c);
+    printf("Enter number of rows and columns: ");
+    scanf("%d%d", &r, &c);
 
-    printf(" Enter elements of the first matrix : \n");
+    printf("Enter elements of first matrix:\n");
     for (i = 0; i < r; i++)
     {
         for (j = 0; j < c; j++)
@@ -16,7 +16,7 @@ int main()
         }
     }
 
-    printf(" Enter elements of the second matrix : \n");
+    printf("Enter elements of second matrix:\n");
     for (i = 0; i < r; i++)
     {
         for (j = 0; j < c; j++)
@@ -33,7 +33,7 @@ int main()
         }
     }
 
-    printf(" Sum of the two matrices : \n");
+    printf("Sum of the two matrices:\n");
     for (i = 0; i < r; i++)
     {
         for (j = 0; j < c; j++)
