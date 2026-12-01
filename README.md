@@ -79,9 +79,7 @@ gcc <filename>.c -o program && ./program
 
 <h2 align="center">📑 Index</h2>
 
-<p align="center"><sub>🗺️ 52 adventures, 13 flavours — pick a topic and jump straight in. Every program has a <b>1-click copy button</b> on GitHub (hover a code block → press 📋)!</sub></p>
-
-#### 🔵 Basics & Formulas
+<p align="center"><sub>🗺️ 52 experiments, in order — pick any one and jump straight in. Every program has a <b>1-click copy button</b> on GitHub (hover a code block → press 📋)!</sub></p>
 
 | # | Experiment | Concepts |
 |:-:|------------|----------|
@@ -90,22 +88,12 @@ gcc <filename>.c -o program && ./program
 | 3 | [Area and circumference of a circle](#experiment-3-area-and-circumference-of-a-circle) | `float` · `π constant` |
 | 4 | [Convert Fahrenheit to Celsius](#experiment-4-convert-fahrenheit-to-celsius) | `float` · `temperature formula` |
 | 5 | [Simple interest](#experiment-5-simple-interest) | `float` · `arithmetic formula` |
-
-#### 🟣 Operators & Swaps
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 6 | [Swap two numbers without using a temporary variable](#experiment-6-swap-two-numbers-without-using-a-temporary-variable) | `arithmetic swap` · `no extra variable` |
 | 7 | [Swap two numbers using a temporary variable](#experiment-7-swap-two-numbers-using-a-temporary-variable) | `temp variable` · `assignment` |
 | 8 | [Check a > b using the conditional operator](#experiment-8-check-a--b-using-the-conditional-operator) | `ternary operator` · `conditionals` |
 | 9 | [Arithmetic and relational operations using short-name method](#experiment-9-arithmetic-and-relational-operations-using-short-name-method) | `shorthand operators` · `relational operators` |
 | 10 | [Evaluate the expression (a+b)*c](#experiment-10-evaluate-the-expression-abc) | `operator precedence` · `int input` |
 | 11 | [Equivalence of two numbers](#experiment-11-equivalence-of-two-numbers) | `if-else` · `nested conditions` |
-
-#### 🟠 Conditionals
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 12 | [Largest of two numbers](#experiment-12-largest-of-two-numbers) | `if-else` · `comparison` |
 | 13 | [Maximum of three numbers](#experiment-13-maximum-of-three-numbers) | `logical AND` · `else-if ladder` |
 | 14 | [Smallest of two numbers](#experiment-14-smallest-of-two-numbers) | `if-else` · `comparison` |
@@ -114,88 +102,38 @@ gcc <filename>.c -o program && ./program
 | 17 | [Odd or even](#experiment-17-odd-or-even) | `modulo` · `if-else` |
 | 18 | [Gross salary of an employee](#experiment-18-gross-salary-of-an-employee) | `else-if ladder` · `salary formula` |
 | 19 | [Average of six subjects with division classification](#experiment-19-average-of-six-subjects-with-division-classification) | `do-while loop` · `1D arrays` |
-
-#### 🟡 Switch & Menus
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 20 | [Day of a week using switch case](#experiment-20-day-of-a-week-using-switch-case) | `switch-case` · `break` |
 | 21 | [Menu driven arithmetic calculations using switch case](#experiment-21-menu-driven-arithmetic-calculations-using-switch-case) | `switch-case` · `menu-driven` |
-
-#### 🟢 Loops & Patterns
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 22 | [Display star pattern](#experiment-22-display-star-pattern) | `nested for loops` · `patterns` |
 | 23 | [Display number triangle pattern](#experiment-23-display-number-triangle-pattern) | `nested for loops` · `patterns` |
 | 24 | [Print Floyd triangle](#experiment-24-print-floyd-triangle) | `nested for loops` · `counter variable` |
-| 36 | [Pyramid star pattern](#experiment-36-pyramid-star-pattern) | `pyramid pattern` · `nested loops` |
-| 37 | [Floyd triangle](#experiment-37-floyd-triangle) | `Floyd triangle` · `counter variable` |
-
-#### 🔴 Arrays & Matrices
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 25 | [Find the sum of array elements](#experiment-25-find-the-sum-of-array-elements) | `1D arrays` · `for loop` |
 | 26 | [Find the largest element in an array](#experiment-26-find-the-largest-element-in-an-array) | `1D arrays` · `comparison` |
 | 27 | [Display a matrix](#experiment-27-display-a-matrix) | `2D arrays` · `nested loops` |
 | 28 | [Addition of two matrices](#experiment-28-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
-| 39 | [Array elements using limit](#experiment-39-array-elements-using-limit) | `array input` · `for loop` |
-| 40 | [Sum of array elements](#experiment-40-sum-of-array-elements) | `1D arrays` · `for loop` |
-| 41 | [Largest element from an array](#experiment-41-largest-element-from-an-array) | `1D arrays` · `comparison` |
-| 42 | [Display a matrix](#experiment-42-display-a-matrix) | `2D arrays` · `nested loops` |
-| 43 | [Addition of two matrices](#experiment-43-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
-
-#### 🔢 Number Logic
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 29 | [Factorial of a number](#experiment-29-factorial-of-a-number) | `factorial` · `for loop` |
 | 30 | [Reverse of a number](#experiment-30-reverse-of-a-number) | `reverse number` · `while loop` |
 | 31 | [Prime or not](#experiment-31-prime-or-not) | `prime check` · `modulo` |
 | 32 | [Armstrong or not](#experiment-32-armstrong-or-not) | `Armstrong number` · `digit extraction` |
 | 33 | [Fibonacci series](#experiment-33-fibonacci-series) | `Fibonacci series` · `variable update` |
-| 35 | [Sum of first 10 natural numbers](#experiment-35-sum-of-first-10-natural-numbers) | `natural numbers` · `for loop` |
-
-#### 📊 Sorting
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 34 | [Ascending and descending order](#experiment-34-ascending-and-descending-order) | `sorting` · `nested loops` |
-
-#### 📝 Strings
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
+| 35 | [Sum of first 10 natural numbers](#experiment-35-sum-of-first-10-natural-numbers) | `natural numbers` · `for loop` |
+| 36 | [Pyramid star pattern](#experiment-36-pyramid-star-pattern) | `pyramid pattern` · `nested loops` |
+| 37 | [Floyd triangle](#experiment-37-floyd-triangle) | `Floyd triangle` · `counter variable` |
 | 38 | [String using gets and puts](#experiment-38-string-using-gets-and-puts) | `strings` · `gets/puts` |
-
-#### 🧩 Functions
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
+| 39 | [Array elements using limit](#experiment-39-array-elements-using-limit) | `array input` · `for loop` |
+| 40 | [Sum of array elements](#experiment-40-sum-of-array-elements) | `1D arrays` · `for loop` |
+| 41 | [Largest element from an array](#experiment-41-largest-element-from-an-array) | `1D arrays` · `comparison` |
+| 42 | [Display a matrix](#experiment-42-display-a-matrix) | `2D arrays` · `nested loops` |
+| 43 | [Addition of two matrices](#experiment-43-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
 | 44 | [Sum of three numbers using a function](#experiment-44-sum-of-three-numbers-using-a-function) | `functions` · `function call` |
 | 45 | [Factorial of a number using recursion](#experiment-45-factorial-of-a-number-using-recursion) | `recursion` · `base case` |
 | 46 | [Call by value](#experiment-46-call-by-value) | `call by value` · `function arguments` |
 | 47 | [Call by reference](#experiment-47-call-by-reference) | `call by reference` · `pointers` |
-
-#### 📍 Pointers
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 48 | [Value and address of a variable using pointers](#experiment-48-value-and-address-of-a-variable-using-pointers) | `pointers` · `address-of operator` |
 | 49 | [Array of pointers](#experiment-49-array-of-pointers) | `array of pointers` · `pointer dereference` |
-
-#### 🏛️ Structures
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 50 | [Declare and define a structure Student](#experiment-50-declare-and-define-a-structure-student) | `structures` · `struct members` |
 | 51 | [Array of structures](#experiment-51-array-of-structures) | `array of structures` · `struct input` |
-
-#### 💾 File Handling
-
-| # | Experiment | Concepts |
-|:-:|------------|----------|
 | 52 | [Create and write data into a file](#experiment-52-create-and-write-data-into-a-file) | `file handling` · `fopen/fprintf` |
 
 ## 🧪 Experiments

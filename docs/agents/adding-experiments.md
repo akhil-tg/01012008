@@ -26,9 +26,9 @@ Append one section at the bottom of the experiments, following the lab-card temp
 
 ### 4. Index row
 
-Add a row to the matching concept-group table (see **Concept groups**): experiment number → linked title → concept chips. A genuinely new topic earns a new `####` group with the next accent in the rotation.
+Add a row at the **bottom** of the single index table: experiment number → linked title → concept chips. The table is one flat list in experiment-number order — no topic grouping, no `####` headings, so a new row never disturbs an existing one.
 
-**Done when:** every experiment on the page appears in exactly one group, and every index link resolves.
+**Done when:** every experiment on the page appears exactly once, in ascending number order, and every index link resolves.
 
 ### 5. Update every count
 
@@ -99,9 +99,9 @@ New experiments have no handwritten record: their README ```c block mirrors the 
 
 Programs sourced from a printed manual (for example the Turbo C++ Lab Manual, Expt. 22–36) are **record experiments**: the README keeps the manual's Turbo-C code, and `experiments/*.c` is the modern GCC-runnable equivalent. Note the manual's own experiment number in the card's footer so the two numbering schemes stay traceable.
 
-### Concept groups
+### Index order
 
-Thirteen groups, in page order: 🔵 Basics & Formulas · 🟣 Operators & Swaps · 🟠 Conditionals · 🟡 Switch & Menus · 🟢 Loops & Patterns · 🔴 Arrays & Matrices · 🔢 Number Logic · 📊 Sorting · 📝 Strings · 🧩 Functions · 📍 Pointers · 🏛️ Structures · 💾 File Handling. New experiments append their group after the last group, and a new group takes the next accent in that rotation.
+The index is a single flat table ordered by experiment number (1 → N). Do not reintroduce topic groups or `####` headings: grouped tables drift out of numeric order as experiments are appended, and readers scan it by number. The card's `🧠` chip line still names the concepts, so topic context isn't lost.
 
 ### Anchors
 
