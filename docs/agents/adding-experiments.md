@@ -1,6 +1,6 @@
 # Adding experiments
 
-The end-to-end workflow when a lab experiment is added or changed: source program, sample input, README lab card, index, every count that claims the current total (43), the PDF, and the ship step. Work the steps in order; each ends on a checkable completion criterion.
+The end-to-end workflow when a lab experiment is added or changed: source program, sample input, README lab card, index, every count that claims the current total (52), the PDF, and the ship step. Work the steps in order; each ends on a checkable completion criterion.
 
 ## Steps
 
@@ -34,13 +34,13 @@ Add a row to the matching concept-group table (see **Concept groups**): experime
 
 The number of experiments is claimed in several places; find them all and make them agree:
 
-- Top badges row: `Experiments-43` shield
-- Banner: the `43 Experiments` chip text, the SVG's `aria-label`, **and** the `43 lab experiments` tagline
-- CI step name: `Compile and run all 43 experiments` in `.github/workflows/run.yml`
-- Hero stats: the `43/43 compile clean` and `53 core concepts` badges (concept count only when new chips introduce a concept)
+- Top badges row: `Experiments-52` shield
+- Banner: the `52 Experiments` chip text, the SVG's `aria-label`, **and** the `52 lab experiments` tagline
+- CI step name: `Compile and run all 52 experiments` in `.github/workflows/run.yml`
+- Hero stats: the `52/52 compile clean` and `70 core concepts` badges (concept count only when new chips introduce a concept)
 - "What you'll learn" table: new skill row or experiment references
 - Title, mission line, and About table
-- The last experiment's finisher line ("That's all 43 🎉") moves to the new last experiment
+- The last experiment's finisher line ("That's all 52 🎉") moves to the new last experiment
 
 **Done when:** a search for the old count finds no stale claim.
 
@@ -101,7 +101,7 @@ Programs sourced from a printed manual (for example the Turbo C++ Lab Manual, Ex
 
 ### Concept groups
 
-Nine groups, in page order: 🔵 Basics & Formulas · 🟣 Operators & Swaps · 🟠 Conditionals · 🟡 Switch & Menus · 🟢 Loops & Patterns · 🔴 Arrays & Matrices · 🔢 Number Logic · 📊 Sorting · 📝 Strings. New experiments append their group after the last group, and a new group takes the next accent in that rotation.
+Thirteen groups, in page order: 🔵 Basics & Formulas · 🟣 Operators & Swaps · 🟠 Conditionals · 🟡 Switch & Menus · 🟢 Loops & Patterns · 🔴 Arrays & Matrices · 🔢 Number Logic · 📊 Sorting · 📝 Strings · 🧩 Functions · 📍 Pointers · 🏛️ Structures · 💾 File Handling. New experiments append their group after the last group, and a new group takes the next accent in that rotation.
 
 ### Anchors
 
