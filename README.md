@@ -1,25 +1,25 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="C Programming Lab Record — a complete collection of 43 C programming experiments, digitized into clean, copy-ready code" width="100%"/>
+  <img src=".github/assets/banner.svg" alt="C Programming Lab Record — a complete collection of 52 C programming experiments, digitized into clean, copy-ready code" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="Lab Build" src="https://github.com/akhil-tg/01012008/actions/workflows/run.yml/badge.svg"/></a>
-  <a href="https://github.com/akhil-tg/01012008"><img alt="experiments" src="https://img.shields.io/badge/Experiments-43-818cf8?style=for-the-badge&logo=c&logoColor=white"/></a>
+  <a href="https://github.com/akhil-tg/01012008"><img alt="experiments" src="https://img.shields.io/badge/Experiments-52-818cf8?style=for-the-badge&logo=c&logoColor=white"/></a>
   <a href="https://github.com/akhil-tg/01012008"><img alt="language" src="https://img.shields.io/badge/Language-C-1e1b4b?style=for-the-badge&logo=c&logoColor=white"/></a>
   <a href="https://github.com/akhil-tg/01012008/blob/main/C_Lab_Record.pdf"><img alt="pdf" src="https://img.shields.io/badge/Full_PDF-download-ea580c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
 </p>
 
 # C Programming Lab Record
 
-**43 C programming experiments, digitized from lab records into clean, copy-ready code.**
+**52 C programming experiments, digitized from lab records into clean, copy-ready code.**
 
 > 🎯 **The mission:** Learn C by reading, running, and modifying small, self-contained lab programs — no setup headaches, just `gcc` and go.
 
 <p align="center">✨ Every program below has a <b>1-click copy button</b> on GitHub — hover over a code block and press 📋</p>
 
 <p align="center">
-  <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="43/43 compile clean" src="https://img.shields.io/badge/43%2F43-compile%20clean-22C55E?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
-  <img alt="53 core concepts" src="https://img.shields.io/badge/53-core%20concepts-4F46E5?style=for-the-badge&logo=c&logoColor=white"/>
+  <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="52/52 compile clean" src="https://img.shields.io/badge/52%2F52-compile%20clean-22C55E?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
+  <img alt="70 core concepts" src="https://img.shields.io/badge/70-core%20concepts-4F46E5?style=for-the-badge&logo=c&logoColor=white"/>
   <img alt="zero setup" src="https://img.shields.io/badge/0-setup%20headaches-EA580C?style=for-the-badge&logo=fire&logoColor=white"/>
 </p>
 
@@ -27,7 +27,7 @@
 
 ## 🎓 What you'll learn
 
-<p align="center"><sub>🍿 43 tiny programs, one giant leap for your C skills — here's the treasure map:</sub></p>
+<p align="center"><sub>🍿 52 tiny programs, one giant leap for your C skills — here's the treasure map:</sub></p>
 
 | 🧠 Skill you'll unlock | 🧪 Where you learn it |
 |------------------------|----------------------|
@@ -42,6 +42,10 @@
 | **Sorting** — ascending and descending order | Experiment 34 |
 | **Text handling** — reading and printing strings | Experiment 38 |
 | **More patterns** — pyramid and Floyd triangle | Experiments 36, 37 |
+| **Function building** — user-defined functions, recursion | Experiments 44–47 |
+| **Pointers** — addresses, dereferencing, array of pointers | Experiments 47–49 |
+| **Grouping data** — structures, arrays of structures | Experiments 50, 51 |
+| **Talking to files** — `fopen`, `fprintf`, `fclose` | Experiment 52 |
 
 ---
 
@@ -69,13 +73,13 @@ gcc <filename>.c -o program && ./program
 > | `getch();` | `getchar();` |
 > | `void main()` | `int main()` … `return 0;` |
 >
-> ✔️ Fun fact: the CI badge up top compiles **all 43 experiments with real GCC** on every push — Turbo-C-isms and all (`gcc -w` is forgiving like a favourite teacher).
+> ✔️ Fun fact: the CI badge up top compiles **all 52 experiments with real GCC** on every push — Turbo-C-isms and all (`gcc -w` is forgiving like a favourite teacher).
 
 ---
 
 <h2 align="center">📑 Index</h2>
 
-<p align="center"><sub>🗺️ 43 experiments, in order — pick any one and jump straight in. Every program has a <b>1-click copy button</b> on GitHub (hover a code block → press 📋)!</sub></p>
+<p align="center"><sub>🗺️ 52 experiments, in order — pick any one and jump straight in. Every program has a <b>1-click copy button</b> on GitHub (hover a code block → press 📋)!</sub></p>
 
 | # | Experiment | Concepts |
 |:-:|------------|----------|
@@ -122,6 +126,15 @@ gcc <filename>.c -o program && ./program
 | 41 | [Largest element from an array](#experiment-41-largest-element-from-an-array) | `1D arrays` · `comparison` |
 | 42 | [Display a matrix](#experiment-42-display-a-matrix) | `2D arrays` · `nested loops` |
 | 43 | [Addition of two matrices](#experiment-43-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
+| 44 | [Sum of three numbers using a function](#experiment-44-sum-of-three-numbers-using-a-function) | `functions` · `function call` |
+| 45 | [Factorial of a number using recursion](#experiment-45-factorial-of-a-number-using-recursion) | `recursion` · `base case` |
+| 46 | [Call by value](#experiment-46-call-by-value) | `call by value` · `function arguments` |
+| 47 | [Call by reference](#experiment-47-call-by-reference) | `call by reference` · `pointers` |
+| 48 | [Value and address of a variable using pointers](#experiment-48-value-and-address-of-a-variable-using-pointers) | `pointers` · `address-of operator` |
+| 49 | [Array of pointers](#experiment-49-array-of-pointers) | `array of pointers` · `pointer dereference` |
+| 50 | [Declare and define a structure Student](#experiment-50-declare-and-define-a-structure-student) | `structures` · `struct members` |
+| 51 | [Array of structures](#experiment-51-array-of-structures) | `array of structures` · `struct input` |
+| 52 | [Create and write data into a file](#experiment-52-create-and-write-data-into-a-file) | `file handling` · `fopen/fprintf` |
 
 ## 🧪 Experiments
 
@@ -2486,7 +2499,461 @@ Sum of the two matrices:
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;🎉 <b>That's all 43 — you finished the record!</b></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-44-sum-of-three-numbers-using-a-function">next: experiment 44 ➜</a></sub></p>
+
+
+### Experiment 44: Sum of three numbers using a function
+
+> 🎯 **AIM:** To find the sum of three numbers using a user-defined function.
+>
+> 😄 *Three numbers walk into a function and leave as one neat sum. 🧮*
+
+<p align="left"><sub>🧠 `functions` · `function call`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+int sum(int a, int b, int c);
+void main()
+{
+    int n1, n2, n3, result;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &n1, &n2, &n3);
+    result = sum(n1, n2, n3);
+    printf("Sum = %d", result);
+    getch();
+}
+int sum(int a, int b, int c)
+{
+    int s;
+    s = a + b + c;
+    return s;
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 44-sum-of-three-numbers-using-a-function.c -o prog && ./prog
+Enter three numbers: 10 20 30
+Sum = 60
+```
+
+<sub>📝 Manual Expt. 37 — first taste of declare, call, then define.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-45-factorial-of-a-number-using-recursion">next: experiment 45 ➜</a></sub></p>
+
+---
+
+### Experiment 45: Factorial of a number using recursion
+
+> 🎯 **AIM:** To find the factorial of a number using recursion.
+>
+> 😄 *It calls itself, counting down until there's nothing left to multiply. 🪜*
+
+<p align="left"><sub>🧠 `recursion` · `base case`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+int factorial(int n);
+void main()
+{
+    int n, result;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    result = factorial(n);
+    printf("Factorial = %d", result);
+    getch();
+}
+int factorial(int n)
+{
+    if (n == 0 || n == 1)
+        return 1;
+    else
+        return n * factorial(n - 1);
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 45-factorial-of-a-number-using-recursion.c -o prog && ./prog
+Enter a number: 5
+Factorial = 120
+```
+
+<sub>📝 Manual Expt. 38 — the loop flavour is Experiment 29, this one is the recursive flavour.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-46-call-by-value">next: experiment 46 ➜</a></sub></p>
+
+---
+
+### Experiment 46: Call by value
+
+> 🎯 **AIM:** To demonstrate passing values to a function by call by value.
+>
+> 😄 *The function gets a photocopy — the original stays untouched. 📄*
+
+<p align="left"><sub>🧠 `call by value` · `function arguments`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void change(int a);
+void main()
+{
+    int x = 10;
+    printf("Before function call: %d\n", x);
+    change(x);
+    printf("After function call: %d\n", x);
+    getch();
+}
+void change(int a)
+{
+    a = 50;
+    printf("Inside function: %d\n", a);
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 46-call-by-value.c -o prog && ./prog
+Before function call: 10
+Inside function: 50
+After function call: 10
+```
+
+<sub>📝 Manual Expt. 39 — `x` is still 10 back in `main()`; the copy changed, not the original.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-47-call-by-reference">next: experiment 47 ➜</a></sub></p>
+
+---
+
+### Experiment 47: Call by reference
+
+> 🎯 **AIM:** To demonstrate passing a value to a function by call by reference.
+>
+> 😄 *Same address, no photocopy — the function edits the real thing. 📍*
+
+<p align="left"><sub>🧠 `call by reference` · `pointers`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void change(int *a);
+void main()
+{
+    int x = 10;
+    printf("Before function call: %d\n", x);
+    change(&x);
+    printf("After function call: %d\n", x);
+    getch();
+}
+void change(int *a)
+{
+    *a = 50;
+    printf("Inside function: %d\n", *a);
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 47-call-by-reference.c -o prog && ./prog
+Before function call: 10
+Inside function: 50
+After function call: 50
+```
+
+<sub>📝 Manual Expt. 40 — compare with Experiment 46: this time `x` really changed.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-48-value-and-address-of-a-variable-using-pointers">next: experiment 48 ➜</a></sub></p>
+
+---
+
+### Experiment 48: Value and address of a variable using pointers
+
+> 🎯 **AIM:** To display the value of a variable and its location using pointers.
+>
+> 😄 *Every variable lives somewhere — pointers know the address. 🏠*
+
+<p align="left"><sub>🧠 `pointers` · `address-of operator`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int a = 50;
+    int *p;
+    p = &a;
+    printf("Value of variable a = %d\n", a);
+    printf("Address of variable a = %p\n", (void *)&a);
+    printf("Value using pointer = %d\n", *p);
+    printf("Address stored in pointer = %p\n", (void *)p);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 48-value-and-address-of-a-variable-using-pointers.c -o prog && ./prog
+Value of variable a = 50
+Address of variable a = 00000033883FFDB4
+Value using pointer = 50
+Address stored in pointer = 00000033883FFDB4
+```
+
+<sub>📝 Manual Expt. 41 — the address changes on every run (`%p` printing is platform-dependent), but both lines always match.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-49-array-of-pointers">next: experiment 49 ➜</a></sub></p>
+
+---
+
+### Experiment 49: Array of pointers
+
+> 🎯 **AIM:** To demonstrate an array of pointers.
+>
+> 😄 *One array, three addresses — a little phone book of variables. 📇*
+
+<p align="left"><sub>🧠 `array of pointers` · `pointer dereference`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    int a = 10, b = 20, c = 30;
+    int *p[3];
+    p[0] = &a;
+    p[1] = &b;
+    p[2] = &c;
+    printf("Values using Array of Pointers:\n");
+    printf("Value of a = %d\n", *p[0]);
+    printf("Value of b = %d\n", *p[1]);
+    printf("Value of c = %d\n", *p[2]);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 49-array-of-pointers.c -o prog && ./prog
+Values using Array of Pointers:
+Value of a = 10
+Value of b = 20
+Value of c = 30
+```
+
+<sub>📝 Manual Expt. 42 — `p[i]` is itself a pointer, so `*p[i]` fetches the value behind it.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-50-declare-and-define-a-structure-student">next: experiment 50 ➜</a></sub></p>
+
+---
+
+### Experiment 50: Declare and define a structure Student
+
+> 🎯 **AIM:** To declare and define a structure `Student`.
+>
+> 😄 *Roll number, name and mark — one student, one tidy bundle. 🎒*
+
+<p align="left"><sub>🧠 `structures` · `struct members`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+#include<string.h>
+struct Student
+{
+    int rollno;
+    char name[20];
+    float mark;
+};
+void main()
+{
+    struct Student s1;
+    s1.rollno = 101;
+    strcpy(s1.name, "Anu");
+    s1.mark = 85.5;
+    printf("Student Details\n");
+    printf("Roll Number: %d\n", s1.rollno);
+    printf("Name: %s\n", s1.name);
+    printf("Mark: %.2f\n", s1.mark);
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 50-declare-and-define-a-structure-student.c -o prog && ./prog
+Student Details
+Roll Number: 101
+Name: Anu
+Mark: 85.50
+```
+
+<sub>📝 Manual Expt. 43 — the record's `s1.name = "Anu"` isn't valid C, so `strcpy()` does the string copy here.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-51-array-of-structures">next: experiment 51 ➜</a></sub></p>
+
+---
+
+### Experiment 51: Array of structures
+
+> 🎯 **AIM:** To read and print details of three students using an array of structures.
+>
+> 😄 *Three students, one structure, zero repetitive variables. 🧑‍🤝‍🧑*
+
+<p align="left"><sub>🧠 `array of structures` · `struct input`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+struct student
+{
+    char name[60];
+    int rollNum;
+    char address[75];
+    float marks;
+} s[3];
+void main()
+{
+    int i;
+    printf("Enter student information:\n");
+    for (i = 0; i < 3; ++i)
+    {
+        s[i].rollNum = i + 1;
+        printf("\nFor roll number %d:\n", s[i].rollNum);
+        printf("Enter Name: ");
+        scanf("%s", s[i].name);
+        printf("Enter Address: ");
+        scanf("%s", s[i].address);
+        printf("Enter marks: ");
+        scanf("%f", &s[i].marks);
+    }
+    printf("\nPrint student Information:\n");
+    for (i = 0; i < 3; ++i)
+    {
+        printf("\nRoll number: %d\n", i + 1);
+        printf("First name: ");
+        puts(s[i].name);
+        printf("Address: ");
+        puts(s[i].address);
+        printf("Marks: %.1f\n", s[i].marks);
+    }
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 51-array-of-structures.c -o prog && ./prog
+Enter student information:
+
+For roll number 1:
+Enter Name: Chaitanya
+Enter Address: Noida
+Enter marks: 95
+
+For roll number 2:
+Enter Name: Ajeet
+Enter Address: Delhi
+Enter marks: 97
+
+For roll number 3:
+Enter Name: Harry
+Enter Address: Agra
+Enter marks: 96.5
+
+Print student Information:
+
+Roll number: 1
+First name: Chaitanya
+Address: Noida
+Marks: 95.0
+
+Roll number: 2
+First name: Ajeet
+Address: Delhi
+Marks: 97.0
+
+Roll number: 3
+First name: Harry
+Address: Agra
+Marks: 96.5
+```
+
+<sub>📝 Manual Expt. 44 — `scanf("%s", ...)` stops at whitespace, so keep names and addresses single-word here.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-52-create-and-write-data-into-a-file">next: experiment 52 ➜</a></sub></p>
+
+---
+
+### Experiment 52: Create and write data into a file
+
+> 🎯 **AIM:** To create a file and write data into it.
+>
+> 😄 *Open, write, close — your C program leaves a paper trail. 📁*
+
+<p align="left"><sub>🧠 `file handling` · `fopen/fprintf`</sub></p>
+
+```c
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+    FILE *fp;
+    fp = fopen("student.txt", "w");
+    fprintf(fp, "Welcome to C Programming");
+    fclose(fp);
+    printf("File created successfully");
+    getch();
+}
+```
+
+<details>
+<summary>💻 <b>Run it</b> — sample session</summary>
+
+```console
+$ gcc 52-create-and-write-data-into-a-file.c -o prog && ./prog
+File created successfully
+```
+
+<sub>📝 Manual Expt. 45 — after the run, `student.txt` contains: `Welcome to C Programming`.</sub>
+
+</details>
+
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;🎉 <b>That's all 52 — you finished the record!</b></sub></p>
 
 
 ---
@@ -2496,7 +2963,7 @@ Sum of the two matrices:
 | | |
 |---|---|
 | 🎓 **Subject** | C Programming Lab |
-| 🧪 **Experiments** | 43 |
+| 🧪 **Experiments** | 52 |
 | 🖊️ **Source** | Handwritten lab record + Turbo C++ manual, digitized |
 | 📄 **Full printable PDF** | [C_Lab_Record.pdf](./C_Lab_Record.pdf) — ready to print |
 | 🌐 **Repository** | [akhil-tg/01012008](https://github.com/akhil-tg/01012008) |
