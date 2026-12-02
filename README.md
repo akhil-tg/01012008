@@ -1,24 +1,24 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="C Programming Lab Record — a complete collection of 52 C programming experiments, digitized into clean, copy-ready code" width="100%"/>
+  <img src=".github/assets/banner.svg" alt="C Programming Lab Record — a complete collection of 47 C programming experiments, digitized into clean, copy-ready code" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="Lab Build" src="https://github.com/akhil-tg/01012008/actions/workflows/run.yml/badge.svg"/></a>
-  <a href="https://github.com/akhil-tg/01012008"><img alt="experiments" src="https://img.shields.io/badge/Experiments-52-818cf8?style=for-the-badge&logo=c&logoColor=white"/></a>
+  <a href="https://github.com/akhil-tg/01012008"><img alt="experiments" src="https://img.shields.io/badge/Experiments-47-818cf8?style=for-the-badge&logo=c&logoColor=white"/></a>
   <a href="https://github.com/akhil-tg/01012008"><img alt="language" src="https://img.shields.io/badge/Language-C-1e1b4b?style=for-the-badge&logo=c&logoColor=white"/></a>
   <a href="https://github.com/akhil-tg/01012008/blob/main/C_Lab_Record.pdf"><img alt="pdf" src="https://img.shields.io/badge/Full_PDF-download-ea580c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
 </p>
 
 # C Programming Lab Record
 
-**52 C programming experiments, digitized from lab records into clean, copy-ready code.**
+**47 C programming experiments, digitized from lab records into clean, copy-ready code.**
 
 > 🎯 **The mission:** Learn C by reading, running, and modifying small, self-contained lab programs — no setup headaches, just `gcc` and go.
 
 <p align="center">✨ Every program below has a <b>1-click copy button</b> on GitHub — hover over a code block and press 📋</p>
 
 <p align="center">
-  <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="52/52 compile clean" src="https://img.shields.io/badge/52%2F52-compile%20clean-22C55E?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
+  <a href="https://github.com/akhil-tg/01012008/actions/workflows/run.yml"><img alt="47/47 compile clean" src="https://img.shields.io/badge/47%2F47-compile%20clean-22C55E?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
   <img alt="70 core concepts" src="https://img.shields.io/badge/70-core%20concepts-4F46E5?style=for-the-badge&logo=c&logoColor=white"/>
   <img alt="zero setup" src="https://img.shields.io/badge/0-setup%20headaches-EA580C?style=for-the-badge&logo=fire&logoColor=white"/>
 </p>
@@ -27,7 +27,7 @@
 
 ## 🎓 What you'll learn
 
-<p align="center"><sub>🍿 52 tiny programs, one giant leap for your C skills — here's the treasure map:</sub></p>
+<p align="center"><sub>🍿 47 tiny programs, one giant leap for your C skills — here's the treasure map:</sub></p>
 
 | 🧠 Skill you'll unlock | 🧪 Where you learn it |
 |------------------------|----------------------|
@@ -36,16 +36,16 @@
 | **Value juggling** — swaps with & without a temp, shorthand ops | Experiments 6, 7, 9 |
 | **Decision making** — `if-else`, ternary, else-if ladders | Experiments 8, 11–19 |
 | **Menu magic** — `switch-case`, `break`, menu-driven programs | Experiments 20, 21 |
-| **Loop arts & crafts** — nested loops, stars, triangles, Floyd | Experiments 19, 22–24 |
-| **Data wrangling** — 1D arrays, 2D matrices, matrix addition | Experiments 25–28, 39–43 |
-| **Number crunching** — factorial, reverse, prime, Armstrong, Fibonacci | Experiments 29–33, 35 |
-| **Sorting** — ascending and descending order | Experiment 34 |
-| **Text handling** — reading and printing strings | Experiment 38 |
-| **More patterns** — pyramid and Floyd triangle | Experiments 36, 37 |
-| **Function building** — user-defined functions, recursion | Experiments 44–47 |
-| **Pointers** — addresses, dereferencing, array of pointers | Experiments 47–49 |
-| **Grouping data** — structures, arrays of structures | Experiments 50, 51 |
-| **Talking to files** — `fopen`, `fprintf`, `fclose` | Experiment 52 |
+| **Loop arts & crafts** — nested loops, stars, triangles, Floyd | Experiments 19, 22, 23 |
+| **Data wrangling** — 1D arrays, 2D matrices, matrix addition | Experiments 34–38 |
+| **Number crunching** — factorial, reverse, prime, Armstrong, Fibonacci | Experiments 24–28, 30 |
+| **Sorting** — ascending and descending order | Experiment 29 |
+| **Text handling** — reading and printing strings | Experiment 33 |
+| **More patterns** — pyramid and Floyd triangle | Experiments 31, 32 |
+| **Function building** — user-defined functions, recursion | Experiments 39–42 |
+| **Pointers** — addresses, dereferencing, array of pointers | Experiments 42–44 |
+| **Grouping data** — structures, arrays of structures | Experiments 45, 46 |
+| **Talking to files** — `fopen`, `fprintf`, `fclose` | Experiment 47 |
 
 ---
 
@@ -73,13 +73,13 @@ gcc <filename>.c -o program && ./program
 > | `getch();` | `getchar();` |
 > | `void main()` | `int main()` … `return 0;` |
 >
-> ✔️ Fun fact: the CI badge up top compiles **all 52 experiments with real GCC** on every push — Turbo-C-isms and all (`gcc -w` is forgiving like a favourite teacher).
+> ✔️ Fun fact: the CI badge up top compiles **all 47 experiments with real GCC** on every push — Turbo-C-isms and all (`gcc -w` is forgiving like a favourite teacher).
 
 ---
 
 <h2 align="center">📑 Index</h2>
 
-<p align="center"><sub>🗺️ 52 experiments, in order — pick any one and jump straight in. Every program has a <b>1-click copy button</b> on GitHub (hover a code block → press 📋)!</sub></p>
+<p align="center"><sub>🗺️ 47 experiments, in order — pick any one and jump straight in. Every program has a <b>1-click copy button</b> on GitHub (hover a code block → press 📋)!</sub></p>
 
 | # | Experiment | Concepts |
 |:-:|------------|----------|
@@ -106,35 +106,30 @@ gcc <filename>.c -o program && ./program
 | 21 | [Menu driven arithmetic calculations using switch case](#experiment-21-menu-driven-arithmetic-calculations-using-switch-case) | `switch-case` · `menu-driven` |
 | 22 | [Display star pattern](#experiment-22-display-star-pattern) | `nested for loops` · `patterns` |
 | 23 | [Display number triangle pattern](#experiment-23-display-number-triangle-pattern) | `nested for loops` · `patterns` |
-| 24 | [Print Floyd triangle](#experiment-24-print-floyd-triangle) | `nested for loops` · `counter variable` |
-| 25 | [Find the sum of array elements](#experiment-25-find-the-sum-of-array-elements) | `1D arrays` · `for loop` |
-| 26 | [Find the largest element in an array](#experiment-26-find-the-largest-element-in-an-array) | `1D arrays` · `comparison` |
-| 27 | [Display a matrix](#experiment-27-display-a-matrix) | `2D arrays` · `nested loops` |
-| 28 | [Addition of two matrices](#experiment-28-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
-| 29 | [Factorial of a number](#experiment-29-factorial-of-a-number) | `factorial` · `for loop` |
-| 30 | [Reverse of a number](#experiment-30-reverse-of-a-number) | `reverse number` · `while loop` |
-| 31 | [Prime or not](#experiment-31-prime-or-not) | `prime check` · `modulo` |
-| 32 | [Armstrong or not](#experiment-32-armstrong-or-not) | `Armstrong number` · `digit extraction` |
-| 33 | [Fibonacci series](#experiment-33-fibonacci-series) | `Fibonacci series` · `variable update` |
-| 34 | [Ascending and descending order](#experiment-34-ascending-and-descending-order) | `sorting` · `nested loops` |
-| 35 | [Sum of first 10 natural numbers](#experiment-35-sum-of-first-10-natural-numbers) | `natural numbers` · `for loop` |
-| 36 | [Pyramid star pattern](#experiment-36-pyramid-star-pattern) | `pyramid pattern` · `nested loops` |
-| 37 | [Floyd triangle](#experiment-37-floyd-triangle) | `Floyd triangle` · `counter variable` |
-| 38 | [String using gets and puts](#experiment-38-string-using-gets-and-puts) | `strings` · `gets/puts` |
-| 39 | [Array elements using limit](#experiment-39-array-elements-using-limit) | `array input` · `for loop` |
-| 40 | [Sum of array elements](#experiment-40-sum-of-array-elements) | `1D arrays` · `for loop` |
-| 41 | [Largest element from an array](#experiment-41-largest-element-from-an-array) | `1D arrays` · `comparison` |
-| 42 | [Display a matrix](#experiment-42-display-a-matrix) | `2D arrays` · `nested loops` |
-| 43 | [Addition of two matrices](#experiment-43-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
-| 44 | [Sum of three numbers using a function](#experiment-44-sum-of-three-numbers-using-a-function) | `functions` · `function call` |
-| 45 | [Factorial of a number using recursion](#experiment-45-factorial-of-a-number-using-recursion) | `recursion` · `base case` |
-| 46 | [Call by value](#experiment-46-call-by-value) | `call by value` · `function arguments` |
-| 47 | [Call by reference](#experiment-47-call-by-reference) | `call by reference` · `pointers` |
-| 48 | [Value and address of a variable using pointers](#experiment-48-value-and-address-of-a-variable-using-pointers) | `pointers` · `address-of operator` |
-| 49 | [Array of pointers](#experiment-49-array-of-pointers) | `array of pointers` · `pointer dereference` |
-| 50 | [Declare and define a structure Student](#experiment-50-declare-and-define-a-structure-student) | `structures` · `struct members` |
-| 51 | [Array of structures](#experiment-51-array-of-structures) | `array of structures` · `struct input` |
-| 52 | [Create and write data into a file](#experiment-52-create-and-write-data-into-a-file) | `file handling` · `fopen/fprintf` |
+| 24 | [Factorial of a number](#experiment-24-factorial-of-a-number) | `factorial` · `for loop` |
+| 25 | [Reverse of a number](#experiment-25-reverse-of-a-number) | `reverse number` · `while loop` |
+| 26 | [Prime or not](#experiment-26-prime-or-not) | `prime check` · `modulo` |
+| 27 | [Armstrong or not](#experiment-27-armstrong-or-not) | `Armstrong number` · `digit extraction` |
+| 28 | [Fibonacci series](#experiment-28-fibonacci-series) | `Fibonacci series` · `variable update` |
+| 29 | [Ascending and descending order](#experiment-29-ascending-and-descending-order) | `sorting` · `nested loops` |
+| 30 | [Sum of first 10 natural numbers](#experiment-30-sum-of-first-10-natural-numbers) | `natural numbers` · `for loop` |
+| 31 | [Pyramid star pattern](#experiment-31-pyramid-star-pattern) | `pyramid pattern` · `nested loops` |
+| 32 | [Floyd triangle](#experiment-32-floyd-triangle) | `Floyd triangle` · `counter variable` |
+| 33 | [String using gets and puts](#experiment-33-string-using-gets-and-puts) | `strings` · `gets/puts` |
+| 34 | [Array elements using limit](#experiment-34-array-elements-using-limit) | `array input` · `for loop` |
+| 35 | [Sum of array elements](#experiment-35-sum-of-array-elements) | `1D arrays` · `for loop` |
+| 36 | [Largest element from an array](#experiment-36-largest-element-from-an-array) | `1D arrays` · `comparison` |
+| 37 | [Display a matrix](#experiment-37-display-a-matrix) | `2D arrays` · `nested loops` |
+| 38 | [Addition of two matrices](#experiment-38-addition-of-two-matrices) | `2D arrays` · `matrix addition` |
+| 39 | [Sum of three numbers using a function](#experiment-39-sum-of-three-numbers-using-a-function) | `functions` · `function call` |
+| 40 | [Factorial of a number using recursion](#experiment-40-factorial-of-a-number-using-recursion) | `recursion` · `base case` |
+| 41 | [Call by value](#experiment-41-call-by-value) | `call by value` · `function arguments` |
+| 42 | [Call by reference](#experiment-42-call-by-reference) | `call by reference` · `pointers` |
+| 43 | [Value and address of a variable using pointers](#experiment-43-value-and-address-of-a-variable-using-pointers) | `pointers` · `address-of operator` |
+| 44 | [Array of pointers](#experiment-44-array-of-pointers) | `array of pointers` · `pointer dereference` |
+| 45 | [Declare and define a structure Student](#experiment-45-declare-and-define-a-structure-student) | `structures` · `struct members` |
+| 46 | [Array of structures](#experiment-46-array-of-structures) | `array of structures` · `struct input` |
+| 47 | [Create and write data into a file](#experiment-47-create-and-write-data-into-a-file) | `file handling` · `fopen/fprintf` |
 
 ## 🧪 Experiments
 
@@ -1418,317 +1413,11 @@ $ gcc 23-number-triangle-pattern.c -o prog && ./prog
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-24-print-floyd-triangle">next: experiment 24 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-24-factorial-of-a-number">next: experiment 24 ➜</a></sub></p>
 
 ---
 
-### Experiment 24: Print Floyd triangle
-
-> 🎯 **AIM:** To display the Floyd triangle.
->
-> 😄 *Every row fills up with the next number — Floyd's classic. 🔢*
-
-<p align="left"><sub>🧠 `nested for loops` · `counter variable`</sub></p>
-
-```c
-#include<stdio.h>
-#include<conio.h>
-void main()
-{
-    int i, j, k = 1;
-    clrscr();
-
-    for (i = 1; i <= 5; i++)
-    {
-        for (j = 1; j <= i; j++)
-        {
-            printf("%d ", k);
-            k++;
-        }
-        printf("\n");
-    }
-
-    getch();
-}
-```
-
-<details>
-<summary>💻 <b>Run it</b> — sample session</summary>
-
-```console
-$ gcc 24-floyd-triangle.c -o prog && ./prog
-1
-2 3
-4 5 6
-7 8 9 10
-11 12 13 14 15
-```
-
-</details>
-
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-25-find-the-sum-of-array-elements">next: experiment 25 ➜</a></sub></p>
-
----
-
-### Experiment 25: Find the sum of array elements
-
-> 🎯 **AIM:** To find the sum of array elements.
->
-> 😄 *Loop, add, repeat — array summing 101. ➕*
-
-<p align="left"><sub>🧠 `1D arrays` · `for loop`</sub></p>
-
-```c
-#include<stdio.h>
-#include<conio.h>
-void main()
-{
-    int n, i, sum = 0;
-    int arr[100];
-    clrscr();
-
-    printf("Enter the number of elements: ");
-    scanf("%d", &n);
-
-    printf("Enter %d elements:\n", n);
-    for (i = 0; i < n; i++)
-    {
-        scanf("%d", &arr[i]);
-        sum += arr[i];
-    }
-
-    printf("Sum of array elements = %d", sum);
-
-    getch();
-}
-```
-
-<details>
-<summary>💻 <b>Run it</b> — sample session</summary>
-
-```console
-$ gcc 25-sum-of-array-elements.c -o prog && ./prog
-Enter the number of elements: 5
-
-Enter 5 elements:
-1 2 3 4 5
-Sum of array elements = 15
-```
-
-</details>
-
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-26-find-the-largest-element-in-an-array">next: experiment 26 ➜</a></sub></p>
-
----
-
-### Experiment 26: Find the largest element in an array
-
-> 🎯 **AIM:** To find the largest element in an array.
->
-> 😄 *One pass, one champion — may the biggest element win. 🏆*
-
-<p align="left"><sub>🧠 `1D arrays` · `comparison`</sub></p>
-
-```c
-#include<stdio.h>
-#include<conio.h>
-void main()
-{
-    int n, i, largest;
-    int arr[100];
-    clrscr();
-
-    printf("Enter the number of elements: ");
-    scanf("%d", &n);
-
-    printf("Enter %d elements:\n", n);
-    for (i = 0; i < n; i++)
-    {
-        scanf("%d", &arr[i]);
-    }
-
-    largest = arr[0];
-    for (i = 1; i < n; i++)
-    {
-        if (arr[i] > largest)
-        {
-            largest = arr[i];
-        }
-    }
-
-    printf("Largest element = %d", largest);
-
-    getch();
-}
-```
-
-<details>
-<summary>💻 <b>Run it</b> — sample session</summary>
-
-```console
-$ gcc 26-largest-element-in-an-array.c -o prog && ./prog
-Enter the number of elements: 5
-
-Enter 5 elements:
-3 9 4 7 1
-Largest element = 9
-```
-
-</details>
-
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-27-display-a-matrix">next: experiment 27 ➜</a></sub></p>
-
----
-
-### Experiment 27: Display a matrix
-
-> 🎯 **AIM:** To display a matrix.
->
-> 😄 *Rows × columns — matrices on display. 🖥️*
-
-<p align="left"><sub>🧠 `2D arrays` · `nested loops`</sub></p>
-
-```c
-#include<stdio.h>
-#include<conio.h>
-void main()
-{
-    int r, c, i, j;
-    int matrix[10][10];
-    clrscr();
-
-    printf("Enter number of rows and columns: ");
-    scanf("%d%d", &r, &c);
-
-    printf("Enter elements of the matrix:\n");
-    for (i = 0; i < r; i++)
-    {
-        for (j = 0; j < c; j++)
-        {
-            scanf("%d", &matrix[i][j]);
-        }
-    }
-
-    printf("The entered matrix is:\n");
-    for (i = 0; i < r; i++)
-    {
-        for (j = 0; j < c; j++)
-        {
-            printf("%d\t", matrix[i][j]);
-        }
-        printf("\n");
-    }
-
-    getch();
-}
-```
-
-<details>
-<summary>💻 <b>Run it</b> — sample session</summary>
-
-```console
-$ gcc 27-display-matrix.c -o prog && ./prog
-Enter number of rows and columns: 2 3
-
-Enter elements of the matrix:
-1 2 3 4 5 6
-
-The entered matrix is:
-1	2	3
-4	5	6
-```
-
-</details>
-
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-28-addition-of-two-matrices">next: experiment 28 ➜</a></sub></p>
-
----
-
-### Experiment 28: Addition of two matrices
-
-> 🎯 **AIM:** To add two matrices.
->
-> 😄 *Two matrices walk in, one sum walks out. ➕➕*
-
-<p align="left"><sub>🧠 `2D arrays` · `matrix addition`</sub></p>
-
-```c
-#include<stdio.h>
-#include<conio.h>
-void main()
-{
-    int r, c, i, j;
-    int mat1[10][10], mat2[10][10], sum[10][10];
-    clrscr();
-
-    printf("Enter number of rows and columns: ");
-    scanf("%d%d", &r, &c);
-
-    printf("Enter elements of first matrix:\n");
-    for (i = 0; i < r; i++)
-    {
-        for (j = 0; j < c; j++)
-        {
-            scanf("%d", &mat1[i][j]);
-        }
-    }
-
-    printf("Enter elements of second matrix:\n");
-    for (i = 0; i < r; i++)
-    {
-        for (j = 0; j < c; j++)
-        {
-            scanf("%d", &mat2[i][j]);
-        }
-    }
-
-    for (i = 0; i < r; i++)
-    {
-        for (j = 0; j < c; j++)
-        {
-            sum[i][j] = mat1[i][j] + mat2[i][j];
-        }
-    }
-
-    printf("Sum of the two matrices:\n");
-    for (i = 0; i < r; i++)
-    {
-        for (j = 0; j < c; j++)
-        {
-            printf("%d\t", sum[i][j]);
-        }
-        printf("\n");
-    }
-
-    getch();
-}
-```
-
-<details>
-<summary>💻 <b>Run it</b> — sample session</summary>
-
-```console
-$ gcc 28-addition-of-two-matrices.c -o prog && ./prog
-Enter number of rows and columns: 2 2
-
-Enter elements of first matrix:
-1 2 3 4
-
-Enter elements of second matrix:
-5 6 7 8
-
-Sum of the two matrices:
-6	8
-10	12
-```
-
-</details>
-
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-29-factorial-of-a-number">next: experiment 29 ➜</a></sub></p>
-
----
-
-### Experiment 29: Factorial of a number
+### Experiment 24: Factorial of a number
 
 > 🎯 **AIM:** To find the factorial of a number.
 >
@@ -1759,7 +1448,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 29-factorial-of-a-number.c -o prog && ./prog
+$ gcc 24-factorial-of-a-number.c -o prog && ./prog
 Enter a number: 5
 Factorial = 120
 ```
@@ -1768,11 +1457,11 @@ Factorial = 120
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-30-reverse-of-a-number">next: experiment 30 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-25-reverse-of-a-number">next: experiment 25 ➜</a></sub></p>
 
 ---
 
-### Experiment 30: Reverse of a number
+### Experiment 25: Reverse of a number
 
 > 🎯 **AIM:** To find the reverse of a number.
 >
@@ -1804,7 +1493,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 30-reverse-of-a-number.c -o prog && ./prog
+$ gcc 25-reverse-of-a-number.c -o prog && ./prog
 Enter a number: 1234
 Reverse of the number = 4321
 ```
@@ -1813,11 +1502,11 @@ Reverse of the number = 4321
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-31-prime-or-not">next: experiment 31 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-26-prime-or-not">next: experiment 26 ➜</a></sub></p>
 
 ---
 
-### Experiment 31: Prime or not
+### Experiment 26: Prime or not
 
 > 🎯 **AIM:** To check whether a number is prime or not.
 >
@@ -1858,7 +1547,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 31-prime-or-not.c -o prog && ./prog
+$ gcc 26-prime-or-not.c -o prog && ./prog
 Enter a number: 17
 17 is a Prime number
 ```
@@ -1867,11 +1556,11 @@ Enter a number: 17
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-32-armstrong-or-not">next: experiment 32 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-27-armstrong-or-not">next: experiment 27 ➜</a></sub></p>
 
 ---
 
-### Experiment 32: Armstrong or not
+### Experiment 27: Armstrong or not
 
 > 🎯 **AIM:** To check whether a number is Armstrong or not.
 >
@@ -1907,7 +1596,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 32-armstrong-or-not.c -o prog && ./prog
+$ gcc 27-armstrong-or-not.c -o prog && ./prog
 Enter a number: 153
 153 is an Armstrong number
 ```
@@ -1916,11 +1605,11 @@ Enter a number: 153
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-33-fibonacci-series">next: experiment 33 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-28-fibonacci-series">next: experiment 28 ➜</a></sub></p>
 
 ---
 
-### Experiment 33: Fibonacci series
+### Experiment 28: Fibonacci series
 
 > 🎯 **AIM:** To display the Fibonacci series.
 >
@@ -1953,7 +1642,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 33-fibonacci-series.c -o prog && ./prog
+$ gcc 28-fibonacci-series.c -o prog && ./prog
 Enter the number of terms: 8
 Fibonacci Series: 0 1 1 2 3 5 8 13 
 ```
@@ -1962,11 +1651,11 @@ Fibonacci Series: 0 1 1 2 3 5 8 13
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-34-ascending-and-descending-order">next: experiment 34 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-29-ascending-and-descending-order">next: experiment 29 ➜</a></sub></p>
 
 ---
 
-### Experiment 34: Ascending and descending order
+### Experiment 29: Ascending and descending order
 
 > 🎯 **AIM:** To display numbers in ascending and descending order.
 >
@@ -2014,7 +1703,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 34-ascending-and-descending-order.c -o prog && ./prog
+$ gcc 29-ascending-and-descending-order.c -o prog && ./prog
 Enter total numbers: 5
 Enter 5 numbers:
 5 3 8 1 9
@@ -2027,11 +1716,11 @@ Descending order: 9 8 5 3 1
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-35-sum-of-first-10-natural-numbers">next: experiment 35 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-30-sum-of-first-10-natural-numbers">next: experiment 30 ➜</a></sub></p>
 
 ---
 
-### Experiment 35: Sum of first 10 natural numbers
+### Experiment 30: Sum of first 10 natural numbers
 
 > 🎯 **AIM:** To calculate the sum of the first 10 natural numbers.
 >
@@ -2059,7 +1748,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 35-sum-of-first-10-natural-numbers.c -o prog && ./prog
+$ gcc 30-sum-of-first-10-natural-numbers.c -o prog && ./prog
 Sum of first 10 natural numbers = 55
 ```
 
@@ -2067,11 +1756,11 @@ Sum of first 10 natural numbers = 55
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-36-pyramid-star-pattern">next: experiment 36 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-31-pyramid-star-pattern">next: experiment 31 ➜</a></sub></p>
 
 ---
 
-### Experiment 36: Pyramid star pattern
+### Experiment 31: Pyramid star pattern
 
 > 🎯 **AIM:** To display the * pattern in pyramid shape.
 >
@@ -2108,7 +1797,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 36-pyramid-star-pattern.c -o prog && ./prog
+$ gcc 31-pyramid-star-pattern.c -o prog && ./prog
 Enter number of rows: 5
     *
    ***
@@ -2121,11 +1810,11 @@ Enter number of rows: 5
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-37-floyd-triangle">next: experiment 37 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-32-floyd-triangle">next: experiment 32 ➜</a></sub></p>
 
 ---
 
-### Experiment 37: Floyd triangle
+### Experiment 32: Floyd triangle
 
 > 🎯 **AIM:** To display the Floyd triangle.
 >
@@ -2159,7 +1848,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 37-floyd-triangle.c -o prog && ./prog
+$ gcc 32-floyd-triangle.c -o prog && ./prog
 Enter number of rows: 5
 1 
 2 3 
@@ -2168,15 +1857,15 @@ Enter number of rows: 5
 11 12 13 14 15 
 ```
 
-<sub>📝 Manual Expt. 30 — same idea as Experiment 24.</sub>
+<sub>📝 Manual Expt. 30 — Floyd triangle with a user-supplied row count.</sub>
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-38-string-using-gets-and-puts">next: experiment 38 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-33-string-using-gets-and-puts">next: experiment 33 ➜</a></sub></p>
 
 ---
 
-### Experiment 38: String using gets and puts
+### Experiment 33: String using gets and puts
 
 > 🎯 **AIM:** To accept a string using gets() and print the same using puts().
 >
@@ -2203,7 +1892,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 38-string-using-gets-and-puts.c -o prog && ./prog
+$ gcc 33-string-using-gets-and-puts.c -o prog && ./prog
 Enter a string: Hello World
 Entered string is: Hello World
 ```
@@ -2212,11 +1901,11 @@ Entered string is: Hello World
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-39-array-elements-using-limit">next: experiment 39 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-34-array-elements-using-limit">next: experiment 34 ➜</a></sub></p>
 
 ---
 
-### Experiment 39: Array elements using limit
+### Experiment 34: Array elements using limit
 
 > 🎯 **AIM:** To input and print array elements using a limit.
 >
@@ -2251,7 +1940,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 39-array-elements-using-limit.c -o prog && ./prog
+$ gcc 34-array-elements-using-limit.c -o prog && ./prog
 Enter array limit: 5
 Enter 5 elements:
 1 2 3 4 5
@@ -2259,15 +1948,15 @@ Array elements are:
 1 2 3 4 5 
 ```
 
-<sub>📝 Manual Expt. 32 — reads and prints an array; Experiment 25 also adds the sum.</sub>
+<sub>📝 Manual Expt. 32 — reads and prints an array; Experiment 35 also adds the sum.</sub>
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-40-sum-of-array-elements">next: experiment 40 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-35-sum-of-array-elements">next: experiment 35 ➜</a></sub></p>
 
 ---
 
-### Experiment 40: Sum of array elements
+### Experiment 35: Sum of array elements
 
 > 🎯 **AIM:** To find the sum of array elements.
 >
@@ -2299,22 +1988,22 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 40-sum-of-array-elements.c -o prog && ./prog
+$ gcc 35-sum-of-array-elements.c -o prog && ./prog
 Enter number of elements: 5
 Enter 5 elements:
 1 2 3 4 5
 Sum of array elements = 15
 ```
 
-<sub>📝 Manual Expt. 33 — same idea as Experiment 25.</sub>
+<sub>📝 Manual Expt. 33 — sums an array with a plain loop.</sub>
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-41-largest-element-from-an-array">next: experiment 41 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-36-largest-element-from-an-array">next: experiment 36 ➜</a></sub></p>
 
 ---
 
-### Experiment 41: Largest element from an array
+### Experiment 36: Largest element from an array
 
 > 🎯 **AIM:** To print the largest element from an array.
 >
@@ -2353,22 +2042,22 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 41-largest-element-from-an-array.c -o prog && ./prog
+$ gcc 36-largest-element-from-an-array.c -o prog && ./prog
 Enter number of elements: 5
 Enter 5 elements:
 3 9 4 7 1
 Largest element = 9
 ```
 
-<sub>📝 Manual Expt. 34 — same idea as Experiment 26.</sub>
+<sub>📝 Manual Expt. 34 — scans the array for its largest element.</sub>
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-42-display-a-matrix">next: experiment 42 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-37-display-a-matrix">next: experiment 37 ➜</a></sub></p>
 
 ---
 
-### Experiment 42: Display a matrix
+### Experiment 37: Display a matrix
 
 > 🎯 **AIM:** To display a matrix.
 >
@@ -2410,7 +2099,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 42-display-a-matrix.c -o prog && ./prog
+$ gcc 37-display-a-matrix.c -o prog && ./prog
 Enter number of rows and columns: 2 3
 Enter matrix elements:
 1 2 3 4 5 6
@@ -2419,15 +2108,15 @@ The Matrix is:
 4	5	6
 ```
 
-<sub>📝 Manual Expt. 35 — same idea as Experiment 27.</sub>
+<sub>📝 Manual Expt. 35 — prints a matrix read from the user.</sub>
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-43-addition-of-two-matrices">next: experiment 43 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-38-addition-of-two-matrices">next: experiment 38 ➜</a></sub></p>
 
 ---
 
-### Experiment 43: Addition of two matrices
+### Experiment 38: Addition of two matrices
 
 > 🎯 **AIM:** To add two matrices.
 >
@@ -2484,7 +2173,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 43-addition-of-two-matrices.c -o prog && ./prog
+$ gcc 38-addition-of-two-matrices.c -o prog && ./prog
 Enter number of rows and columns: 2 2
 Enter elements of first matrix:
 1 2 3 4
@@ -2495,14 +2184,14 @@ Sum of the two matrices:
 10	12
 ```
 
-<sub>📝 Manual Expt. 36 — same idea as Experiment 28.</sub>
+<sub>📝 Manual Expt. 36 — adds two matrices cell by cell.</sub>
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-44-sum-of-three-numbers-using-a-function">next: experiment 44 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-39-sum-of-three-numbers-using-a-function">next: experiment 39 ➜</a></sub></p>
 
 
-### Experiment 44: Sum of three numbers using a function
+### Experiment 39: Sum of three numbers using a function
 
 > 🎯 **AIM:** To find the sum of three numbers using a user-defined function.
 >
@@ -2535,7 +2224,7 @@ int sum(int a, int b, int c)
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 44-sum-of-three-numbers-using-a-function.c -o prog && ./prog
+$ gcc 39-sum-of-three-numbers-using-a-function.c -o prog && ./prog
 Enter three numbers: 10 20 30
 Sum = 60
 ```
@@ -2544,11 +2233,11 @@ Sum = 60
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-45-factorial-of-a-number-using-recursion">next: experiment 45 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-40-factorial-of-a-number-using-recursion">next: experiment 40 ➜</a></sub></p>
 
 ---
 
-### Experiment 45: Factorial of a number using recursion
+### Experiment 40: Factorial of a number using recursion
 
 > 🎯 **AIM:** To find the factorial of a number using recursion.
 >
@@ -2582,20 +2271,20 @@ int factorial(int n)
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 45-factorial-of-a-number-using-recursion.c -o prog && ./prog
+$ gcc 40-factorial-of-a-number-using-recursion.c -o prog && ./prog
 Enter a number: 5
 Factorial = 120
 ```
 
-<sub>📝 Manual Expt. 38 — the loop flavour is Experiment 29, this one is the recursive flavour.</sub>
+<sub>📝 Manual Expt. 38 — the loop flavour is Experiment 24, this one is the recursive flavour.</sub>
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-46-call-by-value">next: experiment 46 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-41-call-by-value">next: experiment 41 ➜</a></sub></p>
 
 ---
 
-### Experiment 46: Call by value
+### Experiment 41: Call by value
 
 > 🎯 **AIM:** To demonstrate passing values to a function by call by value.
 >
@@ -2626,7 +2315,7 @@ void change(int a)
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 46-call-by-value.c -o prog && ./prog
+$ gcc 41-call-by-value.c -o prog && ./prog
 Before function call: 10
 Inside function: 50
 After function call: 10
@@ -2636,11 +2325,11 @@ After function call: 10
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-47-call-by-reference">next: experiment 47 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-42-call-by-reference">next: experiment 42 ➜</a></sub></p>
 
 ---
 
-### Experiment 47: Call by reference
+### Experiment 42: Call by reference
 
 > 🎯 **AIM:** To demonstrate passing a value to a function by call by reference.
 >
@@ -2671,21 +2360,21 @@ void change(int *a)
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 47-call-by-reference.c -o prog && ./prog
+$ gcc 42-call-by-reference.c -o prog && ./prog
 Before function call: 10
 Inside function: 50
 After function call: 50
 ```
 
-<sub>📝 Manual Expt. 40 — compare with Experiment 46: this time `x` really changed.</sub>
+<sub>📝 Manual Expt. 40 — compare with Experiment 41: this time `x` really changed.</sub>
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-48-value-and-address-of-a-variable-using-pointers">next: experiment 48 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-43-value-and-address-of-a-variable-using-pointers">next: experiment 43 ➜</a></sub></p>
 
 ---
 
-### Experiment 48: Value and address of a variable using pointers
+### Experiment 43: Value and address of a variable using pointers
 
 > 🎯 **AIM:** To display the value of a variable and its location using pointers.
 >
@@ -2713,7 +2402,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 48-value-and-address-of-a-variable-using-pointers.c -o prog && ./prog
+$ gcc 43-value-and-address-of-a-variable-using-pointers.c -o prog && ./prog
 Value of variable a = 50
 Address of variable a = 00000033883FFDB4
 Value using pointer = 50
@@ -2724,11 +2413,11 @@ Address stored in pointer = 00000033883FFDB4
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-49-array-of-pointers">next: experiment 49 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-44-array-of-pointers">next: experiment 44 ➜</a></sub></p>
 
 ---
 
-### Experiment 49: Array of pointers
+### Experiment 44: Array of pointers
 
 > 🎯 **AIM:** To demonstrate an array of pointers.
 >
@@ -2758,7 +2447,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 49-array-of-pointers.c -o prog && ./prog
+$ gcc 44-array-of-pointers.c -o prog && ./prog
 Values using Array of Pointers:
 Value of a = 10
 Value of b = 20
@@ -2769,11 +2458,11 @@ Value of c = 30
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-50-declare-and-define-a-structure-student">next: experiment 50 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-45-declare-and-define-a-structure-student">next: experiment 45 ➜</a></sub></p>
 
 ---
 
-### Experiment 50: Declare and define a structure Student
+### Experiment 45: Declare and define a structure Student
 
 > 🎯 **AIM:** To declare and define a structure `Student`.
 >
@@ -2809,7 +2498,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 50-declare-and-define-a-structure-student.c -o prog && ./prog
+$ gcc 45-declare-and-define-a-structure-student.c -o prog && ./prog
 Student Details
 Roll Number: 101
 Name: Anu
@@ -2820,11 +2509,11 @@ Mark: 85.50
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-51-array-of-structures">next: experiment 51 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-46-array-of-structures">next: experiment 46 ➜</a></sub></p>
 
 ---
 
-### Experiment 51: Array of structures
+### Experiment 46: Array of structures
 
 > 🎯 **AIM:** To read and print details of three students using an array of structures.
 >
@@ -2875,7 +2564,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 51-array-of-structures.c -o prog && ./prog
+$ gcc 46-array-of-structures.c -o prog && ./prog
 Enter student information:
 
 For roll number 1:
@@ -2915,11 +2604,11 @@ Marks: 96.5
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-52-create-and-write-data-into-a-file">next: experiment 52 ➜</a></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;•&nbsp; <a href="#experiment-47-create-and-write-data-into-a-file">next: experiment 47 ➜</a></sub></p>
 
 ---
 
-### Experiment 52: Create and write data into a file
+### Experiment 47: Create and write data into a file
 
 > 🎯 **AIM:** To create a file and write data into it.
 >
@@ -2945,7 +2634,7 @@ void main()
 <summary>💻 <b>Run it</b> — sample session</summary>
 
 ```console
-$ gcc 52-create-and-write-data-into-a-file.c -o prog && ./prog
+$ gcc 47-create-and-write-data-into-a-file.c -o prog && ./prog
 File created successfully
 ```
 
@@ -2953,7 +2642,7 @@ File created successfully
 
 </details>
 
-<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;🎉 <b>That's all 52 — you finished the record!</b></sub></p>
+<p align="center"><sub>🗂️ <a href="#-index">⬆ back to index</a> &nbsp;🎉 <b>That's all 47 — you finished the record!</b></sub></p>
 
 
 ---
@@ -2963,7 +2652,7 @@ File created successfully
 | | |
 |---|---|
 | 🎓 **Subject** | C Programming Lab |
-| 🧪 **Experiments** | 52 |
+| 🧪 **Experiments** | 47 |
 | 🖊️ **Source** | Handwritten lab record + Turbo C++ manual, digitized |
 | 📄 **Full printable PDF** | [C_Lab_Record.pdf](./C_Lab_Record.pdf) — ready to print |
 | 🌐 **Repository** | [akhil-tg/01012008](https://github.com/akhil-tg/01012008) |
